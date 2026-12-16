@@ -1,0 +1,23 @@
+:root { --ink: #1b2a4a; --paper: #f3f5fa; --accent: #b4235a; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 1rem/1.5 system-ui, sans-serif; color: var(--ink); background: var(--paper); }
+nav { display: flex; gap: 1.5rem; padding: 1rem; background: var(--ink); }
+nav a { color: #fff; }
+main { max-width: 64rem; margin: auto; padding: 1rem; }
+a { color: var(--accent); }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(min(18rem, 100%), 1fr)); }
+.ticket { display: grid; grid-template-columns: 6rem 1fr; background: #fff; border-radius: .5rem; overflow: hidden; }
+.ticket time { display: flex; flex-direction: column; align-items: center; justify-content: center; color: #fff; background: var(--accent); border-right: 4px dashed var(--paper); }
+.ticket time strong { font-size: 2.2rem; line-height: 1; }
+.ticket div { padding: .75rem 1rem; overflow-wrap: anywhere; }
+.ticket h2 { margin: 0; font-size: 1.15rem; }
+.ticket p { margin: .25rem 0; }
+.full { font-weight: 700; color: var(--accent); }
+.filter { display: flex; flex-wrap: wrap; gap: 1rem; align-items: end; margin-bottom: 1.5rem; }
+.stack { display: grid; gap: .75rem; max-width: 24rem; }
+input:not([type=checkbox]):not([type=hidden]), select { display: block; width: 100%; padding: .5rem; font: inherit; }
+button, .button { display: inline-block; justify-self: start; padding: .5rem 1rem; font: inherit; color: #fff; background: var(--ink); border: 0; border-radius: .25rem; cursor: pointer; }
+.notice, .errors { padding: .75rem 1.5rem; background: #fff; border-left: 4px solid var(--accent); }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: .5rem; text-align: left; border-bottom: 1px solid #d5daea; }
